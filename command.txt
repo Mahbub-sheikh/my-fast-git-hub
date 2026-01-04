@@ -1,0 +1,9 @@
+# 1. one time is project to start git
+git init
+# 2. evry time to add
+git add .
+# evry time you commit 
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/Mahbub-sheikh/my-fast-git-hub.git
+git push -u origin main
